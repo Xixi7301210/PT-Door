@@ -1,0 +1,9 @@
+# PT-Door
+## __PT-Door: Physics-Aware Policy Learning with Visuotactile Sensing for Post-Grasp Robotic Door Opening__
+
+💡 The paper has been submitted to _IEEE Transactions on Industrial Electronics_.
+![PT-Door](/idea.png)
+## Paper abstract
+
+
+Robotic door opening is a fundamental contact-rich manipulation task that requires sustained and stable interaction between the robot and the environment. Achieving reliable performance remains challenging due to complex interaction dynamics arising from unknown door physical properties and uncertain contact states. To address these challenges, we propose PT-Door, a physics-aware policy learning framework with visuotactile sensing for post-grasp opening of unlatched hinged doors. PT-Door adopts a two-stage learning paradigm in simulation. First, an oracle policy is trained using reinforcement learning with access to tactile observations and privileged door physical parameters. Second, a physical properties perception module is trained to infer latent physical representations from sequential tactile and proprioceptive observations, aligning them with the latent space induced by privileged physical parameters. This enables a privilege-free sensorimotor policy to achieve physics-aware behavior without privileged inputs. The resulting policy can be directly deployed on real robots using tactile and proprioceptive observations. Extensive experiments in simulation and on a fixed-base UR5 manipulator across real-world cabinet doors demonstrate that PT-Door achieves superior performance, with success rates of 89\% in simulation and 80\% in direct real-world deployment. By inferring task-relevant physical representations from interaction histories and leveraging visuotactile sensing, PT-Door bridges physics-informed policy learning and practical tactile-based deployment, offering a viable framework for contact-rich manipulation under complex interaction dynamics.
